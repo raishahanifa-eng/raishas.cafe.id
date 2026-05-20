@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>💫 Raisha's Cafe ✨</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/parallax.js/1.4.2/parallax.min.js"></script>
+    
+    <style>
+        body { font-family: 'Poppins', sans-serif !important; }
+        .tm-text-gold { color: #3E2723 !important; }
+        .navbar-custom { display: flex; align-items: center; background: white; padding: 10px 25px; border-radius: 50px !important; }
+        .tm-menu-container { display: flex; flex-direction: column; gap: 15px; padding: 10px; }
+        .tm-menu-item { 
+            display: flex; align-items: center; 
+            background: rgba(255, 255, 255, 0.75); 
+            padding: 15px !important; 
+            border-radius: 25px !important;
+            transition: 0.3s;
+            border: 1px solid rgba(255, 255, 255, 0.5);
+        }
+        .tm-menu-item img { width: 100px !important; height: 100px !important; object-fit: cover; margin-right: 20px !important; border-radius: 20px !important; flex-shrink: 0; }
+        .tm-menu-item h3 { font-size: 1.1rem; color: #2D1B18; font-weight: 600; margin-bottom: 2px; }
+        .tm-menu-item p { font-size: 0.9rem; color: #4E342E; font-weight: 400; }
+        .parallax-window { min-height: 100vh; display: flex; align-items: center; justify-content: center; }
+    </style>
+</head>
+<body>
+
+    <nav class="fixed w-full z-50 pt-5 px-5">
+        <div class="container mx-auto flex justify-end">
+            <ul class="navbar-custom shadow-lg">
+                <li class="mx-3"><a href="#intro" class="tm-text-gold font-semibold text-sm">Intro 🏠</a></li>
+                <li class="mx-3"><a href="#menu" class="tm-text-gold font-semibold text-sm">Menu ☕</a></li>
+                <li class="mx-3"><a href="#about" class="tm-text-gold font-semibold text-sm">About 🌸</a></li>
+                <li class="mx-3"><a href="#contact" class="tm-text-gold font-semibold text-sm">Contact 💌</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div id="intro" class="parallax-window" data-parallax="scroll" data-image-src="img/image-depan.jpg">
+        <div class="bg-white bg-opacity-70 p-10 text-center rounded-3xl">
+            <h1 class="tm-text-gold text-4xl mb-3">Raisha's Cafe 🍰</h1>
+            <p class="tm-text-gold text-lg">your daily energy booster! ✨</p>
+        </div>
+    </div>
+
+    <div id="menu" class="parallax-window py-20" data-parallax="scroll" data-image-src="img/image-food.jpg">
+        <div class="container mx-auto">
+            <div class="text-center mb-10"><h2 class="bg-white py-3 px-8 text-3xl font-medium inline-block rounded-full">Our Cafe Menu 🍩</h2></div>
+            <div class="flex flex-col lg:flex-row gap-6 px-4">
+               <div class="flex-1 tm-menu-container">
+                   <div class="tm-menu-item"><img src="img/image-noodle.jpg" alt="Noodle"><div><h3>Noodle 🍜</h3><p>Normal 20K | Large 25K</p></div></div>
+                   <div class="tm-menu-item"><img src="img/dagingg-gif.gif" alt="Beef"><div><h3>Beef rice bowl(Special Edition)🍜</h3><p>Normal 17K | Large 20.50K</p></div></div>
+                   <div class="tm-menu-item"><img src="img/image-dorayaki.jpg" alt="Dorayaki"><div><h3>Dorayaki 🥮</h3><p>Normal 15K | Large 75K</p></div></div>
+                   <div class="tm-menu-item"><img src="img/image-sushii.jpg" alt="Sushi"><div><h3>Sushi 🍣</h3><p>Normal 30K | Large 45K</p></div></div>
+               </div>
+               <div class="flex-1 tm-menu-container">
+                   <div class="tm-menu-item"><img src="img/shortcake-img.jpg" alt="Cake"><div><h3>Shortcake 🍰</h3><p>Normal 20K | Large 35K</p></div></div>
+                   <div class="tm-menu-item"><img src="img/pancakes-img.jpg" alt="Pancakes"><div><h3>Pancake 🥞</h3><p>Normal 20K | Extra 25K</p></div></div>
+                   <div class="tm-menu-item"><img src="img/jeruk-gambar.jpg" alt="Orange"><div><h3>Orange Juice 🥛</h3><p>Small 14K | Normal 18K</p></div></div>
+                   <div class="tm-menu-item"><img src="img/makananlagi-gbr.jpg" alt="Toast"><div><h3>Toast 🧊</h3><p>Small 10K | Normal 15K</p></div></div>
+               </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="about" class="parallax-window" data-parallax="scroll" data-image-src="img/wallpaper.jpg">
+        <div class="container mx-auto px-4">
+            <div class="bg-white bg-opacity-80 p-10 rounded-3xl">
+                <h2 class="text-3xl mb-4 tm-text-gold font-medium">About our cafe 🌸</h2>
+                <p class="text-lg">Menghadirkan kedamaian ala dunia Ghibli di dunia nyata. Tempat pelarian yang damai untuk baca buku, melamun teduh, dan banyak spot foto 💖</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="contact" class="parallax-window" data-parallax="scroll" data-image-src="img/image-pulau.jpg">
+        <div class="container mx-auto px-4 flex flex-col lg:flex-row items-center gap-6">
+            <div class="bg-white bg-opacity-80 p-8 rounded-2xl flex-1">
+                <h2 class="text-2xl mb-4 tm-text-gold">Contact Us 📞</h2>
+                <p class="mb-4">Jl. Laksda Adisucipto No.80, Yogyakarta.</p>
+                <div class="w-full h-40 mb-4 rounded-xl overflow-hidden shadow-lg">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3953.070717253503!2d110.4048473757657!3d-7.781845677271974!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e7a59f1c7d24f07%3A0x6b4c1c9b6b7d5e4!2sJl.%20Laksda%20Adisucipto%2C%20Yogyakarta!5e0!3m2!1sid!2sid!4v1680000000000" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+                <a href="https://wa.me/6281390396760" target="_blank" class="inline-block bg-green-500 text-white px-5 py-2 rounded-full hover:bg-green-600 transition">Chat WhatsApp 💬</a>
+				<a href="mailto:iffaahanifaa@gmail.com" class="text-center bg-red-500 text-white px-5 py-2 rounded-full hover:bg-red-600 transition font-semibold">Email Us 📧</a>
+                </div>
+            </div>
+            </div>
+            <div class="bg-black bg-opacity-50 p-8 rounded-3xl flex-1 w-full">
+                <form>
+                <form>
+                    <input type="text" placeholder="Name" class="w-full bg-transparent border-b text-white py-2 mb-3">
+                    <input type="email" placeholder="Email" class="w-full bg-transparent border-b text-white py-2 mb-3">
+                    <textarea placeholder="Message..." class="w-full bg-transparent border-b text-white py-2 mb-3"></textarea>
+                    <button class="text-white hover:text-yellow-500">Send it! ✈️</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <footer class="relative w-full py-10 bg-black text-white">
+        <div class="container mx-auto px-8 text-lg flex flex-col md:flex-row justify-between">
+            <span>Copyright 2026 Raisha's Cafe. All rights reserved.</span>
+            <span class="mt-5 md:mt-0">Design: <a href="https://www.blog.raisha.com" target="_parent" class="hover:text-yellow-500 underline">Raisha[dot]com</a></span>
+        </div>
+    </footer>
+
+    <script src="js/jquery-3.6.0.min.js"></script>
+    <script src="js/parallax.min.js"></script>
+    <script>
+        $(function(){
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    document.querySelector(this.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+                });
+            });
+        });
+    </script>
+</body>
+</html>
